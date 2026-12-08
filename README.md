@@ -32,4 +32,4 @@
 
 
 ---
-<p align="center">Maintained by <b><a href="https://mdrrana.dev">mdrrana.dev</a></b> & <a href="https://fibernox.com">FiberNox Engineering</a>.</p>
+Maintained by [mdrrana.dev](https://mdrrana.dev) & [FiberNox Engineering](https://fibernox.com)
