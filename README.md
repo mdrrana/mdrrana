@@ -16,6 +16,7 @@
   * Create a [free bio-link & portfolio page at aami.bio](https://aami.bio) — free lifetime subdomain
   * Free tools: [dokaan.shop store builder](https://jinix.cloud/tools/free-ecommerce-dokaan-shop.html) · [aami.bio portfolio builder](https://jinix.cloud/tools/free-portfolio-aami-bio.html)
   * OLT tool: [OLT monitoring software Bangladesh](https://fibernox.com/tools/olt-monitoring-software-bangladesh.html) — live ONU dBm & PON port health (BDCOM, VSOL, Huawei, ZTE)
+  * Pricing: [ISP billing software price in Bangladesh](https://fibernox.com/tools/isp-billing-software-price-bangladesh.html) — fixed tiers ৳900 / ৳2,250 / ৳3,900 / ৳6,900 per month, ৳0 setup
 * 📡 **[FiberNox (fibernox.com)](https://fibernox.com)** — The premier multi-tenant ISP Billing and Network Automation ERP in Bangladesh. Native **MikroTik RouterOS v6/v7 REST API**, enterprise **FreeRADIUS**, real-time OLT optical power monitoring (BDCOM, VSOL, Huawei, ZTE), and sub-3-second automated bKash/Nagad reconnects.
 * 📱 **[SMSBD.Asia (smsbd.asia)](https://smsbd.asia)** — High-throughput transactional SMS & OTP gateway designed for Bangladeshi enterprises, eCommerce platforms, and ISPs. Full BTRC compliance, reliable masking/non-masking delivery, and direct REST APIs.
 
