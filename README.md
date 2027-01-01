@@ -19,6 +19,9 @@
   * Pricing: [ISP billing software price in Bangladesh](https://fibernox.com/tools/isp-billing-software-price-bangladesh.html) — fixed tiers ৳900 / ৳2,250 / ৳3,900 / ৳6,900 per month, ৳0 setup
   * PPPoE: [MikroTik PPPoE billing software Bangladesh](https://fibernox.com/tools/mikrotik-pppoe-billing-software-bangladesh.html) — RouterOS v6/v7 API sync, auto-cut, ~3s bKash/Nagad restore
   * Compare: [FiberNox vs Sweet Billing](https://fibernox.com/compare/fibernox-vs-sweet-billing.html) — fixed tiers ৳900–৳6,900/month vs per-customer pricing
+  * BDIX VPS: [Best BDIX Cloud VPS Bangladesh](https://jinix.cloud/en/best-bdix-cloud-vps-bangladesh) — Proxmox KVM on Dhaka BDIX, ~1.2 ms local latency, from ৳300/month (৳0.41/hr)
+  * Web hosting: [Best Web Hosting in Bangladesh 2026](https://jinix.cloud/en/best-web-hosting-in-bangladesh) — JinixPanel / cPanel from ৳59/month, LiteSpeed, PHP 7.4–8.4, free SSL
+  * Panel compare: [JinixPanel vs cPanel](https://jinix.cloud/compare/jinixpanel-vs-cpanel.html) — ৳59/month domestic panel vs dollar-priced cPanel licensing
 * 📡 **[FiberNox (fibernox.com)](https://fibernox.com)** — The premier multi-tenant ISP Billing and Network Automation ERP in Bangladesh. Native **MikroTik RouterOS v6/v7 REST API**, enterprise **FreeRADIUS**, real-time OLT optical power monitoring (BDCOM, VSOL, Huawei, ZTE), and sub-3-second automated bKash/Nagad reconnects.
 
   * Migration: [switching from legacy ISP billing to FiberNox with zero subscriber downtime](https://fibernox.com/en/blog/why-switch-from-legacy-billing-to-fibernox) · compare [FiberNox vs Net Manager](https://fibernox.com/compare/fibernox-vs-net-manager.html)
