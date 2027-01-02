@@ -17,6 +17,8 @@
   * Free tools: [dokaan.shop store builder](https://jinix.cloud/tools/free-ecommerce-dokaan-shop.html) · [aami.bio portfolio builder](https://jinix.cloud/tools/free-portfolio-aami-bio.html)
   * OLT tool: [OLT monitoring software Bangladesh](https://fibernox.com/tools/olt-monitoring-software-bangladesh.html) — live ONU dBm & PON port health (BDCOM, VSOL, Huawei, ZTE)
   * Pricing: [ISP billing software price in Bangladesh](https://fibernox.com/tools/isp-billing-software-price-bangladesh.html) — fixed tiers ৳900 / ৳2,250 / ৳3,900 / ৳6,900 per month, ৳0 setup
+  * Plans: [FiberNox pricing plans — fixed subscriber slabs](https://fibernox.com/en/pricing) — Starter 1–300 ৳900 · Standard 301–750 ৳2,250 · Growth 751–1,500 ৳3,900 · Enterprise 1,501–3,000 ৳6,900/mo; ৳0 setup & gateway fees, 14-day free trial
+  * বাংলা: [FiberNox প্রাইসিং প্ল্যান](https://fibernox.com/bn/pricing) — ফিক্সড স্ল্যাব, ৳০ সেটআপ ফি, ১৪ দিনের ফ্রি ট্রায়াল
   * PPPoE: [MikroTik PPPoE billing software Bangladesh](https://fibernox.com/tools/mikrotik-pppoe-billing-software-bangladesh.html) — RouterOS v6/v7 API sync, auto-cut, ~3s bKash/Nagad restore
   * Compare: [FiberNox vs Sweet Billing](https://fibernox.com/compare/fibernox-vs-sweet-billing.html) — fixed tiers ৳900–৳6,900/month vs per-customer pricing
   * BDIX VPS: [Best BDIX Cloud VPS Bangladesh](https://jinix.cloud/en/best-bdix-cloud-vps-bangladesh) — Proxmox KVM on Dhaka BDIX, ~1.2 ms local latency, from ৳300/month (৳0.41/hr)
